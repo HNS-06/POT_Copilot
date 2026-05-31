@@ -1,0 +1,46 @@
+[
+  {
+    "input": "send 10 POT to Alice",
+    "output": {
+      "action": "transfer",
+      "token": "POT",
+      "amount": 10,
+      "recipient": "Alice",
+      "schedule": null,
+      "memo": "send 10 POT to Alice"
+    }
+  },
+  {
+    "input": "stake 50 POT",
+    "output": {
+      "action": "stake",
+      "token": "POT",
+      "amount": 50,
+      "recipient": null,
+      "schedule": null,
+      "memo": "stake 50 POT"
+    }
+  },
+  {
+    "input": "schedule 5 POT transfer every Friday",
+    "output": {
+      "action": "transfer",
+      "token": "POT",
+      "amount": 5,
+      "recipient": null,
+      "schedule": "every Friday",
+      "memo": "schedule 5 POT transfer every Friday"
+    }
+  },
+  {
+    "input": "show my balance",
+    "output": {
+      "action": "balance_query",
+      "token": "POT",
+      "amount": null,
+      "recipient": null,
+      "schedule": null,
+      "memo": "show my balance"
+    }
+  }
+]
